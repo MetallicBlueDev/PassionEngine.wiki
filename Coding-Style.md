@@ -1,4 +1,5 @@
-# Coding Style
+A few words about the style and rules of development.
+
 Rather than writing hundreds of lines on the standards, try to just soak in what already exists.
 Readability is important, but not doing too much is even more important.
 
