@@ -14,7 +14,7 @@ https://www.php-fig.org/psr/psr-4/
 https://www.php-fig.org/psr/psr-1/
 
 > **Note**
-> 4.2. Properties : MUST be in lower case.
+> 4.2. Properties : MUST be in camelCase.
 
 ## PSR-2: Coding Style Guide
 https://www.php-fig.org/psr/psr-2/
