@@ -1,6 +1,13 @@
+# Source & database 
+
 The installation process is simple.
 
 1. Copy ```./TREngine``` sources to your server.
 1. Go to ```./TREngine/configs``` to configure the engine.
 1. Create a new database
 1. Import the *database_structure.sql* script found in ```./TREngine/Engine/Install```
+
+# Netbeans 9.0 with PHP 7.1
+1. Download and install Apache NetBeans 9.0 : http://netbeans.apache.org/download/index.html
+1. Go to Tools>Plugins>Settings and add ```bits.netbeans.org/dev/nbms-and-javadoc/lastSuccessfulBuild/artifact/nbbuild/nbms/updates.xml.gz```
+1. In Available Plugins, select "Php" and click "Install"
