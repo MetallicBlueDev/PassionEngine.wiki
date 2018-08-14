@@ -3,6 +3,7 @@ A few words about the style and rules of development.
 Rather than writing hundreds of lines on the standards, try to just soak in what already exists.
 Readability is important, but not doing too much is even more important.
 
+# PHP & PSR
 Use the *PHP Standards Recommendations* :
 https://www.php-fig.org/psr/#accepted
 
@@ -18,6 +19,11 @@ https://www.php-fig.org/psr/psr-1/
 
 ## PSR-2: Coding Style Guide
 https://www.php-fig.org/psr/psr-2/
+
+# Specific to the project
+
+## PHP: Things not to use
+1. Error control operator: the at sign (@). Never use it.
 
 ## Rule for the database
 1. Put everything in lowercase
