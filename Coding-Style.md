@@ -23,9 +23,10 @@ https://www.php-fig.org/psr/psr-2/
 # Specific to the project
 
 ## PHP: things to know
-1. Do not use error control operator: the at sign (`@`). Never use it.
-2. Do not use `print()`. `echo()` does it lighter.
-3. Do not use `Global`. Global variables come with some special overhead.
+1. Do **not** use error control operator: the at `@` sign. Never use it.
+2. Do **not** use `print()`. `echo()` does it lighter.
+3. Do **not** use `Global`. Global variables come with some special overhead.
+4. Do **not** use double quoted syntax for Strings: the `"` sign. [99%](http://php.net/manual/en/language.types.string.php#language.types.string.syntax.double) of time, it is necessary to use the single quotation mark `'`.
 
 ## Rule for the database
 1. Put everything in lowercase
