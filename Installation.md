@@ -2,10 +2,10 @@
 
 The installation process is simple.
 
-1. Copy ```./TREngine``` sources to your server.
-1. Go to ```./TREngine/Includes``` to configure the engine.
+1. Copy ```./PassionEngine``` sources to your server.
+1. Go to ```./PassionEngine/Includes``` to configure the engine.
 1. Create a new database
-1. Import the *database_structure.sql* script found in ```./TREngine/Engine/Install```
+1. Import the *database_structure.sql* script found in ```./PassionEngine/Engine/Install```
 
 # PHP development environment
 Use [XAMPP](https://www.apachefriends.org/) to get a php development environment quickly.
