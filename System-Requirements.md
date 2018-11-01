@@ -1,3 +1,7 @@
+To safely run **PassionEngine** in your server we need to have some of the server settigs adjusted and some packages installed.
+
+:cherry_blossom: PassionEngine requires a web server capable of running PHP applications with a database.
+
 # Server Requirements
 Find the technical requirements on the server side.
 
@@ -75,8 +79,8 @@ Find the technical requirements on the client side.
 
 | Supported Browsers | Version |
 | ------------------ | ------- |
-| Chrome | latest |
-| Firefox | latest |
-| Safari | latest |
-| Edge | latest |
-| Internet Explorer|  >= 11 |
+| [Google Chrome](https://www.google.com/chrome/) | latest (Windows, MacOS, Linux) |
+| [Firefox](https://www.mozilla.org/firefox/) | latest (Windows, MacOS, Linux) |
+| [Safari](https://www.apple.com/safari/) | latest (MacOS) |
+| [Edge](https://www.microsoft.com/windows/microsoft-edge) | latest |
+| [Internet Explorer](https://www.mozilla.org/firefox/) |  >= 11 |
