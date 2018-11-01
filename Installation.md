@@ -1,5 +1,7 @@
-# Source & database 
+# System Requirements
+Find the official system requirements at [Wiki Page](https://github.com/MetallicBlueDev/PassionEngine/wiki/System-Requirements).
 
+# Source & database 
 The installation process is simple.
 
 1. Copy ```./PassionEngine``` sources to your server.
