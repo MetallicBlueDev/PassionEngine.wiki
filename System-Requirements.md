@@ -17,7 +17,7 @@ Configuration needed for [PHP](http://php.net/).
 
 | Title | Description |
 | ----- | ----------- |
-| [PHP version](http://php.net/supported-versions.php) | >= 7.2 |
+| [PHP version](http://php.net/supported-versions.php) | >= 7.1 |
 | [File uploads](http://php.net/manual/ini.core.php#ini.file-uploads) | ON 💚 |
 | [JSON](http://php.net/manual/json.installation.php) | ON 💚 |
 | [MB string](http://php.net/manual/mbstring.installation.php) | ON 💚 |
