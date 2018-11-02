@@ -28,6 +28,9 @@ https://www.php-fig.org/psr/psr-2/
 3. Do **not** use `Global`. Global variables come with some special overhead.
 4. Do **not** use double quoted syntax for Strings: the `"` sign. [99%](http://php.net/manual/en/language.types.string.php#language.types.string.syntax.double) of time, it is necessary to use the single quotation mark `'`.
 
+## Various little things
+1. If you create a new folder, also create an [index.html](https://github.com/MetallicBlueDev/PassionEngine/blob/master/Engine/index.html) file.
+
 ## Rule for the database
 1. Put everything in lowercase
 2. Separate words with the underscore
