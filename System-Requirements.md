@@ -1,4 +1,4 @@
-To safely run **PassionEngine** in your server we need to have some of the server settigs adjusted and some packages installed.
+To safely run **PassionEngine** in your server we need to have some of the server settings adjusted and some packages installed.
 
 :cherry_blossom: PassionEngine requires a web server capable of running PHP applications with a database.
 
